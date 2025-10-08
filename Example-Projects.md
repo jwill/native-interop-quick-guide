@@ -5,6 +5,8 @@
 
 
 
+Code from IO demo, need to bump to 0.14.2.
+
 ## LevelDB 
 
 https://github.com/flutter/demos/tree/main/jnigen_db_native_interop
@@ -15,11 +17,14 @@ notable thing to look at is the [leveldb.dart file][].
 
 That was written by hand to provide a readable Dart layer between the user and JNI internals. 
 
-## Calling JS from Dart
+## Embedding languages in Dart
+
+It is possible via jnigen or ffigen to call/embed languages in an applications and interact with them from Dart.
+This app uses Graalvm libraries to embed an [addressable JS instance][] in Dart via JNI.
 
 https://github.com/flutter/demos/tree/main/graalvm_test_native_interop
 
-This app uses Graalvm libraries to embed an [addressable JS instance][] in Dart via JNI.
+This is the file of note to see the embedding in action.
 
 https://github.com/flutter/demos/blob/main/graalvm_test_native_interop/bin/graalvm_test.dart
 

@@ -26,8 +26,9 @@ classes:
 
 You can see the Java types that are pre-included [here](https://github.com/dart-lang/native/tree/d3c3acb4c67331e5b22010555f7d4f19d4fb5689/pkgs/jni/lib/src/lang). There are a number from `java.lang`, `java.util`, and `java.nio`.
 
-
-
+```yaml
 Build failed due to use of deleted Android v1 embedding.
+```
 
-Update your project to a more recent version of Flutter. You can do it manually but it is more failsafe to create a new project and copy over the needed files.
+Update your project to a more recent version of Flutter. You can do it manually but it is more failsafe to create a 
+new project and copy over the needed files.
